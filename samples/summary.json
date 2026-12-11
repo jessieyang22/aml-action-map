@@ -1,0 +1,65 @@
+{
+ "actions": 17,
+ "years": "2021-2026",
+ "total_penalties_usd": 6845455829.2,
+ "by_year": [
+  {
+   "year": 2021,
+   "n": 3,
+   "penalties_usd": 498000000.0
+  },
+  {
+   "year": 2022,
+   "n": 3,
+   "penalties_usd": 169555829.2
+  },
+  {
+   "year": 2023,
+   "n": 4,
+   "penalties_usd": 3431500000.0
+  },
+  {
+   "year": 2024,
+   "n": 2,
+   "penalties_usd": 1300900000.0
+  },
+  {
+   "year": 2025,
+   "n": 2,
+   "penalties_usd": 40500000.0
+  },
+  {
+   "year": 2026,
+   "n": 3,
+   "penalties_usd": 1405000000.0
+  }
+ ],
+ "by_sector": {
+  "Depository Institutions": 8,
+  "Money Services Businesses": 4,
+  "Securities and Futures": 2,
+  "Unlisted": 2,
+  "Casinos": 1
+ },
+ "tag_counts": {
+  "sar_failures": 15,
+  "transaction_monitoring": 13,
+  "kyc_cdd": 12,
+  "sanctions_pep_media": 10,
+  "edd_high_risk": 9,
+  "staffing": 6,
+  "beneficial_ownership": 5,
+  "alert_backlog": 3
+ },
+ "tag_counts_2023_on": {
+  "actions": 11,
+  "sar_failures": 10,
+  "kyc_cdd": 9,
+  "transaction_monitoring": 8,
+  "sanctions_pep_media": 8,
+  "edd_high_risk": 6,
+  "beneficial_ownership": 5,
+  "staffing": 4,
+  "alert_backlog": 2
+ }
+}
